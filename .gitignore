@@ -1,0 +1,65 @@
+node_modules/
+
+.git/
+.expo/
+
+dist/
+web-build/
+expo-env.d.ts
+
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+.metro-health-check*
+
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+.DS_Store
+*.pem
+
+.env
+.env.*
+.env.local
+.env.*.local
+.env.production
+.env.staging
+
+*.tsbuildinfo
+
+.natively/
+
+# Food catalog builder API caches
+scripts/.usda_cache.json
+scripts/.off_cache.json
+
+# Generated Supabase CSV import batches (local only)
+scripts/.food_import_*/
+scripts/scripts/
+supabase/migrations/028_import_food_data_part*.sql
+
+# Regenerated script outputs (local only)
+scripts/.serving_desc_sql_batches/
+scripts/.video_meta/
+scripts/.food_mcp_batches/
+scripts/excel/
+scripts/*.enriched.json
+scripts/foodfusionconfirmed_*.log
+scripts/*_report.json
+scripts/food\ database/*_audit.csv
+food\ database/audits/
+
+android/
+ios/
+
+netlify.toml
+.netlify/
+
+pnpm-lock.yaml
+
+!.env.example

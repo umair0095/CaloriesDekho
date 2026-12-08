@@ -1,0 +1,94 @@
+{
+  "expo": {
+    "name": "CaloriesDekho",
+    "slug": "caloriesdekho",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./public/Logo1.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./public/Logo1.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A1A14"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.caloriesdekho.app",
+      "usesAppleSignIn": true,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSUserNotificationsUsageDescription": "Optional meal prompts, daily logging nudges, weekly summaries, and goal refresh hints.",
+        "NSPhotoLibraryAddUsageDescription": "CaloriesDekho saves your streak share card to Photos so you can post it on Instagram or other apps.",
+        "NSMotionUsageDescription": "CaloriesDekho reads your step count to automatically update your daily activity log."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./public/Logo1.png",
+        "backgroundColor": "#FEF7F0"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.caloriesdekho.app",
+      "permissions": [
+        "POST_NOTIFICATIONS",
+        "VIBRATE",
+        "READ_MEDIA_IMAGES",
+        "android.permission.ACTIVITY_RECOGNITION"
+      ]
+    },
+    "plugins": [
+      "expo-font",
+      "expo-router",
+      "expo-web-browser",
+      "expo-apple-authentication",
+      [
+        "expo-notifications",
+        {
+          "icon": "./public/Logo1.png",
+          "color": "#FEF7F0"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "CaloriesDekho needs access to your photos to upload food images and receipts.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "CaloriesDekho saves your streak share card to Photos so you can post it on Instagram or other apps.",
+          "savePhotosPermission": "CaloriesDekho saves your streak share card to Photos so you can post it on Instagram or other apps.",
+          "isAccessMediaLocationEnabled": false
+        }
+      ],
+      "expo-secure-store",
+      [
+        "expo-sensors",
+        {
+          "motionPermission": "CaloriesDekho reads your step count to automatically update your daily activity log."
+        }
+      ],
+      [
+        "@sentry/react-native",
+        {
+          "organization": "caloriesdekho",
+          "project": "react-native"
+        }
+      ]
+    ],
+    "scheme": "caloriesdekho",
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "replace-with-your-eas-project-id"
+      }
+    }
+  }
+}
